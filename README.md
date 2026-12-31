@@ -68,6 +68,8 @@ This app does **not** request the `INTERNET` permission or `REQUEST_IGNORE_BATTE
 
 ## Setup Instructions
 
+Download the latest pre-built APK from the [Releases](https://github.com/wapster1114/RunFitVoice/releases) page and install it on your device.
+
 After installing the APK, open **RunFitVoice** and complete the **4 initial setup items** from top to bottom (returning to the app automatically re-checks each status):
 
 1. **Allow App Notifications**
