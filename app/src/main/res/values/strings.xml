@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Service -->
+    <string name="app_name">RunFitVoice</string>
+    <string name="service_label">RunFitVoice Service</string>
+    <string name="version_format">v%1$s</string>
+    <string name="version_placeholder">v1.0</string>
+
+    <!-- Status Card -->
+    <string name="status_checking">Checking status...</string>
+    <string name="status_sub_standby_initial">Status: Standby</string>
+    <string name="status_ready">● Ready</string>
+    <plurals name="status_missing_setup">
+        <item quantity="one">● %d setup item remaining</item>
+        <item quantity="other">● %d setup items remaining</item>
+    </plurals>
+    <string name="status_sub_stopped_no_listener">Status: Stopped (Notification access not granted)</string>
+    <string name="status_sub_active">Status: Active (Waiting to announce workout)</string>
+    <string name="status_sub_idle">Status: Idle (Waiting for Connected GPS)</string>
+    <string name="status_sub_waiting_service">Status: Standby (Waiting for notification service)</string>
+
+    <!-- Setup Checklist -->
+    <string name="section_initial_setup">Initial Setup (4 required items)</string>
+    <string name="badge_completed">Done</string>
+    <string name="badge_not_set">Not set</string>
+    <string name="badge_check_required">Check</string>
+
+    <string name="setup_notification_title">1. Allow App Notifications</string>
+    <string name="setup_notification_desc">Required to show the active status notification during workouts and ensure reliable screen wake.</string>
+    <string name="setup_notification_btn">Allow Notifications</string>
+
+    <string name="setup_listener_title">2. Allow Notification Access</string>
+    <string name="setup_listener_desc">Required to read Fitbit workout notifications and pause/resume music.\n*If the toggle is greyed out after sideloading the APK, open \"App Info\" below, tap the top-right menu (︙), and select \"Allow restricted settings\" first.</string>
+    <string name="setup_listener_btn">Open Notification Access</string>
+
+    <string name="setup_turn_screen_on_title">3. Allow \"Turn Screen On\"</string>
+    <string name="setup_turn_screen_on_desc">To fetch the latest data while the screen is off, enable RunFitVoice under \"Special access → Turn screen on\".</string>
+    <string name="setup_turn_screen_on_guide_denied">Enable RunFitVoice under \"Special access → Turn screen on\".</string>
+    <string name="setup_turn_screen_on_guide_unknown">This device cannot automatically check this permission. Open Settings and make sure \"Turn screen on\" is enabled.</string>
+    <string name="setup_turn_screen_on_btn">Open Turn Screen On Settings</string>
+
+    <string name="setup_battery_title">4. Set Battery to \"Unrestricted\"</string>
+    <string name="setup_battery_desc">Prevents the OS from stopping the service while sleeping. Open \"Battery\" and select \"Unrestricted\".</string>
+    <string name="setup_battery_btn">Open Battery Settings</string>
+
+    <!-- Announcement Settings -->
+    <string name="section_speech_settings">Announcement Settings</string>
+    <string name="speech_settings_desc">Distance and elapsed time are always announced. Select optional items:</string>
+    <string name="checkbox_read_heart_rate">Announce Heart Rate</string>
+    <string name="checkbox_read_current_time">Announce Current Time (24-hour format)</string>
+
+    <!-- Test & Tools -->
+    <string name="section_test_tools">Test &amp; Tools</string>
+    <string name="btn_test_speak">Test Announcement</string>
+    <string name="btn_app_info">App Info</string>
+    <string name="footer_privacy_note">This app has no Internet permission. All notification data is processed strictly on your device.</string>
+
+    <!-- Dialogs & Toasts -->
+    <string name="dialog_notification_access_title">About Notification Access</string>
+    <string name="dialog_notification_access_message">RunFitVoice uses Notification Access solely to read Fitbit workout notifications (distance, time, and heart rate).\n\nIt has no Internet permission and never sends any notification data off your device.\n\nEnable \"RunFitVoice\" on the next screen.</string>
+    <string name="dialog_open_settings">Open Settings</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <string name="toast_turn_screen_on">Enable RunFitVoice under \"Turn screen on\"</string>
+    <string name="toast_battery_unrestricted">Open \"Battery\" and select \"Unrestricted\"</string>
+    <string name="toast_tts_not_ready">Speech engine is initializing. Please try again.</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_channel_name">RunFitVoice Running Service</string>
+    <string name="notification_foreground_title">RunFitVoice Active</string>
+    <string name="notification_foreground_text">Waiting for workout notifications</string>
+
+    <!-- TTS Templates -->
+    <string name="tts_startup">Voice readout system started</string>
+    <string name="tts_notification_not_found">Notification not found</string>
+    <string name="tts_distance_km_singular">%1$s kilometer</string>
+    <string name="tts_distance_km">%1$s kilometers</string>
+    <string name="tts_distance_mi_singular">%1$s mile</string>
+    <string name="tts_distance_mi">%1$s miles</string>
+    <plurals name="tts_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="tts_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="tts_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <string name="tts_time_hms">%1$s %2$s %3$s</string>
+    <string name="tts_time_hm">%1$s %2$s</string>
+    <string name="tts_time_ms">%1$s %2$s</string>
+    <string name="tts_heart_rate">Heart rate %1$s</string>
+    <string name="tts_current_time">%1$02d:%2$02d</string>
+</resources>

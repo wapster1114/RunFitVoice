@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Service -->
+    <string name="app_name">RunFitVoice</string>
+    <string name="service_label">RunFitVoice Service</string>
+    <string name="version_format">v%1$s</string>
+    <string name="version_placeholder">v1.0</string>
+
+    <!-- Status Card -->
+    <string name="status_checking">状態を確認中...</string>
+    <string name="status_sub_standby_initial">状態：待機中</string>
+    <string name="status_ready">● 準備完了</string>
+    <plurals name="status_missing_setup">
+        <item quantity="other">● 未完了の初期設定が %d 件あります</item>
+    </plurals>
+    <string name="status_sub_stopped_no_listener">状態：停止中（通知へのアクセスが未許可）</string>
+    <string name="status_sub_active">状態：稼働中（ワークアウト読み上げ待機）</string>
+    <string name="status_sub_idle">状態：休眠中（Connected GPS 待ち）</string>
+    <string name="status_sub_waiting_service">状態：待機中（通知サービス接続待ち）</string>
+
+    <!-- Setup Checklist -->
+    <string name="section_initial_setup">初期設定（4項目・すべて必須）</string>
+    <string name="badge_completed">完了</string>
+    <string name="badge_not_set">未設定</string>
+    <string name="badge_check_required">要確認</string>
+
+    <string name="setup_notification_title">1. アプリの通知を許可</string>
+    <string name="setup_notification_desc">ワークアウト中の稼働通知表示と、画面点灯動作に必要です。</string>
+    <string name="setup_notification_btn">通知を許可する</string>
+
+    <string name="setup_listener_title">2. 通知へのアクセスを許可</string>
+    <string name="setup_listener_desc">Fitbit のワークアウト通知読み取りと、音楽の一時停止・再開に必要です。\n※APK直接導入でスイッチが押せない場合は、下の「アプリ情報」右上メニュー（︙）から「制限付き設定を許可」を先に実行してください。</string>
+    <string name="setup_listener_btn">通知へのアクセスを開く</string>
+
+    <string name="setup_turn_screen_on_title">3. 画面をオンにするを許可</string>
+    <string name="setup_turn_screen_on_desc">画面消灯中に最新データを取得するため、「特別なアクセス → 画面をオンにする」で RunFitVoice をオンにしてください。</string>
+    <string name="setup_turn_screen_on_guide_denied">「特別なアクセス → 画面をオンにする」で RunFitVoice をオンにしてください。</string>
+    <string name="setup_turn_screen_on_guide_unknown">この機種では許可状態を自動判定できません。設定画面で「画面をオンにする」がオンになっているか確認してください。</string>
+    <string name="setup_turn_screen_on_btn">画面オン設定を開く</string>
+
+    <string name="setup_battery_title">4. バッテリーを「制限なし」にする</string>
+    <string name="setup_battery_desc">スリープによるサービス停止を防ぎます。開いた画面の「バッテリー」から「制限なし」を選択してください。</string>
+    <string name="setup_battery_btn">バッテリー設定を開く</string>
+
+    <!-- Announcement Settings -->
+    <string name="section_speech_settings">読み上げ設定</string>
+    <string name="speech_settings_desc">距離と経過時間は常に読み上げます。追加項目を選択してください。</string>
+    <string name="checkbox_read_heart_rate">心拍数を読み上げる</string>
+    <string name="checkbox_read_current_time">現在時刻を読み上げる（24時間表記）</string>
+
+    <!-- Test & Tools -->
+    <string name="section_test_tools">動作確認・ツール</string>
+    <string name="btn_test_speak">読み上げテスト</string>
+    <string name="btn_app_info">アプリ情報</string>
+    <string name="footer_privacy_note">本アプリはインターネット権限を持たず、通知内容は端末内のみで処理されます。</string>
+
+    <!-- Dialogs & Toasts -->
+    <string name="dialog_notification_access_title">通知へのアクセスについて</string>
+    <string name="dialog_notification_access_message">RunFitVoice は Fitbit のワークアウト通知（距離・時間・心拍数）を読み取るためだけに通知アクセスを使用します。\n\nインターネット権限を持たず、通知内容を外部へ送信することは一切ありません。\n\n次の画面で「RunFitVoice」をオンにしてください。</string>
+    <string name="dialog_open_settings">設定を開く</string>
+    <string name="dialog_cancel">キャンセル</string>
+
+    <string name="toast_turn_screen_on">「画面をオンにする」で RunFitVoice をオンにしてください</string>
+    <string name="toast_battery_unrestricted">「バッテリー」から「制限なし」を選択してください</string>
+    <string name="toast_tts_not_ready">音声エンジンの準備中です。もう一度お試しください。</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_channel_name">RunFitVoiceランニング常駐</string>
+    <string name="notification_foreground_title">RunFitVoice 稼働中</string>
+    <string name="notification_foreground_text">ランニングの通知を待機しています</string>
+
+    <!-- TTS Templates -->
+    <string name="tts_startup">読み上げシステムを起動しました</string>
+    <string name="tts_notification_not_found">通知が見つかりません</string>
+    <string name="tts_distance_km_singular">%1$sキロ</string>
+    <string name="tts_distance_km">%1$sキロ</string>
+    <string name="tts_distance_mi_singular">%1$sマイル</string>
+    <string name="tts_distance_mi">%1$sマイル</string>
+    <plurals name="tts_hours">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <plurals name="tts_minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <plurals name="tts_seconds">
+        <item quantity="other">%d秒</item>
+    </plurals>
+    <string name="tts_time_hms">%1$s%2$s%3$s</string>
+    <string name="tts_time_hm">%1$s%2$s</string>
+    <string name="tts_time_ms">%1$s%2$s</string>
+    <string name="tts_heart_rate">心拍数、%1$s</string>
+    <string name="tts_current_time">現在、%1$d時%2$d分</string>
+</resources>
